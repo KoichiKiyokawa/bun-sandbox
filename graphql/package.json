@@ -12,6 +12,6 @@
   },
   "dependencies": {
     "graphql": "^16.7.1",
-    "graphql-yoga": "^4.0.3"
+    "graphql-yoga": "^6.0.0"
   }
 }
