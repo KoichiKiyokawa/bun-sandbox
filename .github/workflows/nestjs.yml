@@ -21,7 +21,7 @@ jobs:
         working-directory: nestjs
     steps:
       - uses: actions/checkout@v7
-      - uses: oven-sh/setup-bun@v1
+      - uses: oven-sh/setup-bun@v2
         with:
           bun-version: 1.5.0
       - run: bun i --frozen-lockfile
