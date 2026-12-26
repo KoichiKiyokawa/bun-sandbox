@@ -17,7 +17,7 @@ export default async function Home() {
         <Link
           href={`${todo.id}`}
           key={todo.id}
-          className="block border shadow p-4"
+          className="block border border-gray-200 shadow-sm p-4"
         >
           <h2>{todo.title}</h2>
         </Link>
