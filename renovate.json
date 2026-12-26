@@ -1,3 +1,12 @@
 {
-  "extends": ["github>KoichiKiyokawa/renovate-config"]
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>KoichiKiyokawa/renovate-config"],
+  "packageRules": [
+    {
+      "description": "nestjs/ は typescript-eslint と nest build が、nextjs/ は eslint-config-next 内の typescript-eslint が TypeScript 7 で廃止された JS Compiler API を要求するため、TypeScript を 7.0.0 未満に制限する",
+      "matchFileNames": ["nestjs/**", "nextjs/**"],
+      "matchPackageNames": ["typescript"],
+      "allowedVersions": "<7.0.0"
+    }
+  ]
 }
