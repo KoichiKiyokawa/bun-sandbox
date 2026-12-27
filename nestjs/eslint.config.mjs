@@ -4,7 +4,7 @@ import eslintPluginPrettierRecommended from 'eslint-plugin-prettier/recommended'
 
 export default [
   {
-    ignores: ['eslint.config.mjs', 'dist/**'],
+    ignores: ['eslint.config.mjs', 'dist/**', 'src/generated/**'],
   },
   ...tsPlugin.configs['flat/recommended'],
   eslintPluginPrettierRecommended,
